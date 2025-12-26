@@ -934,6 +934,7 @@ from .jiosaavn import (
     JioSaavnSongIE,
 )
 from .joj import JojIE
+from .joyn import JoynIE
 from .jove import JoveIE
 from .jstream import JStreamIE
 from .jtbc import (
